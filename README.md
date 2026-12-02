@@ -7,7 +7,7 @@
 
 ## Árvore das profissões
 
-Este repositório reúne o mapeamento da árvore genealógica profissional da família de **Alice Bárbara** e a pesquisa documentada no arquivo `pesquisa.md`, desenvolvida a partir da proposta *“Três profissões: o que mudou e o que vai mudar”*. O objetivo é relacionar a trajetória de trabalho entre gerações da família com a análise das transformações ocorridas nos últimos 20 anos no Brasil e as projeções de impacto da Inteligência Artificial (IA) nos próximos 10 anos.
+Este repositório reúne o mapeamento da árvore genealógica profissional da família de **Alice Bárbara** e uma pesquisa, desenvolvida a partir da proposta *“Três profissões: o que mudou e o que vai mudar”*. O objetivo é relacionar a trajetória de trabalho entre gerações com a análise das transformações ocorridas nos últimos 20 anos no Brasil e as projeções de impacto da Inteligência Artificial (IA) nos próximos 10 anos.
 
 ---
 
@@ -24,11 +24,11 @@ A árvore genealógica apresenta o histórico de ocupações e formações ao lo
 
 ---
 
-## Conexão entre a Árvore e a Pesquisa (`pesquisa.md`)
+## Conexão entre a Árvore e a Pesquisa
 
 Enquanto as gerações anteriores da família construíram suas carreiras em áreas ligadas ao esporte, à prestação de serviços, à educação, à administração e ao empreendedorismo, o momento atual de **Alice Bárbara** como estudante é marcado pela descoberta de vocações e pela abertura a novos horizontes profissionais.
 
-Como desdobramento dessa trajetória de aprendizado e adaptação, o arquivo `pesquisa.md` amplia o olhar da árvore genealógica ao investigar três áreas técnicas e científicas de interesse futuro — **Engenharia Civil**, **Engenharia Marinha** e **Medicina Veterinária** — analisando como cada uma evoluiu no Brasil nas últimas duas décadas e de que forma a Inteligência Artificial transformará suas rotinas na próxima década.
+Como desdobramento dessa trajetória de aprendizado e adaptação, o arquivo amplia o olhar da árvore genealógica ao investigar três áreas técnicas e científicas de interesse futuro — **Engenharia Civil**, **Engenharia Marinha** e **Medicina Veterinária** — analisando como cada uma evoluiu no Brasil nas últimas duas décadas e de que forma a Inteligência Artificial transformará suas rotinas na próxima década.
 
 ---
 
