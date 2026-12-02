@@ -55,4 +55,4 @@ O desenvolvimento do material seguiu quatro etapas principais:
 
 ---
 
-**Meu portfólio -** https://alicefilgueiras.github.io/portifolio/
+**Meu portfólio -** https://alicefilgueiras.github.io/portfolio/
