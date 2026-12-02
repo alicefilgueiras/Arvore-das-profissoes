@@ -52,3 +52,7 @@ O desenvolvimento do material seguiu quatro etapas principais:
 2. Definição de três áreas profissionais de interesse para análise histórica (últimos 20 anos) e projeção tecnológica (próximos 10 anos com IA).
 3. Verificação de cada afirmação relevante em fontes reais e especializadas.
 4. Registro no arquivo `pesquisa.md` apenas das informações confirmadas, acompanhadas de seus respectivos links de referência.
+
+---
+
+**Meu portfólio -** https://alicefilgueiras.github.io/portifolio/
